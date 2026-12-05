@@ -28,6 +28,14 @@ The usual answer is a loyalty app, but nobody wants to install a separate app fo
 
 From the live site. The QR code is blurred because it is a real enrollment link.
 
+**On a real phone:** the card saved in Google Wallet (1 of 6 visits), and the nearby notification Google Wallet showed when I was close to the branch.
+
+<p>
+  <img src="images/wallet-card-phone.png" alt="Loyalty card in Google Wallet" width="300">
+  &nbsp;&nbsp;
+  <img src="images/wallet-nearby-notification.png" alt="Google Wallet nearby notification" width="420">
+</p>
+
 **Merchant overview:** the shop's QR code and a live preview of the Wallet card.
 
 ![Merchant overview](images/merchant-overview.png)
