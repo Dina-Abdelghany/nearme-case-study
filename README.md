@@ -143,4 +143,4 @@ The site is live at [near-me.tech](https://near-me.tech), deployed on a VPS with
 
 ---
 
-Dina Abdelghany · [LinkedIn](https://linkedin.com/in/dina-abdelghany) · [GitHub](https://github.com/Dina-Elmowafy)
+Dina Abdelghany · [LinkedIn](https://linkedin.com/in/dina-abdelghany) · [GitHub](https://github.com/Dina-Abdelghany)
